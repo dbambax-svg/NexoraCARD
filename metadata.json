@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA CARD — Carte Digitale & Mini-Boutique de Luxe",
+  "description": "Application web de carte de visite digitale haut de gamme, mini-boutique avec paiement Mobile Money, marketplace VIP et studio d'impression QR recto-verso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
